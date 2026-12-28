@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ajay Vibuthi | Projects</title>
+<meta name="description" content="Ajay Vibuthi, software developer and BVRIT student. Projects — Python, full-stack development and machine learning.">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header id="top">
+<a class="brand" href="index.html" aria-label="Ajay Vibuthi home">AV<span>.</span></a>
+<nav id="menu" aria-label="Main">
+<a href="index.html" >Home</a>
+<a href="about.html" >About</a>
+<a href="projects.html" aria-current="page">Projects</a>
+<a href="experience.html" >Experience</a>
+<a href="contact.html" >Contact</a></nav>
+<div class="tools">
+<button id="theme" aria-label="Switch to light mode">☀</button>
+<a class=pill href="AjayVibuthi.pdf" download>Résumé <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
+<button id="toggle" aria-controls="menu" aria-expanded="false" aria-label="Open navigation">☰</button>
+</div>
+</header>
+<main>
+<section id=work>
+<h1>Selected <em>projects</em></h1>
+<div class=grid>
+<article id="pitchiq">
+<div class="art art0" role=img aria-label="Red leather cricket ball on grass"></div><small>JavaScript · Node.js · SQLite</small>
+<h3>PitchIQ</h3>
+<p>A cricket scorer that lets you call out runs or use hand gestures while watching the game.</p>
+<details>
+<summary>How it works</summary>
+<p>I used the Web Speech API for voice input and a KNN classifier for gestures. Monte Carlo simulations estimate final scores and win probabilities. Players can share a live scorecard and track performance across a tournament.</p></details>
+<div class=links>
+<a href="https://pitchiq-ai-cricket-scoring-production.up.railway.app/">Live demo</a>
+<a href="https://github.com/Ajayvi20/PitchIQ-AI-Cricket-Scoring">GitHub</a></div>
+</article>
+<article id="homelyhub">
+<div class="art art1" role=img aria-label="Modern rental home"></div><small>React · Express · MongoDB</small>
+<h3>HomelyHub</h3>
+<p>A property booking app where guests can filter listings, pick dates and manage bookings.</p>
+<details>
+<summary>How it works</summary>
+<p>I designed the MongoDB records for properties, guests and bookings. I built REST endpoints in Node.js and Express, then used JWTs and role checks to control who could manage each listing.</p></details>
+<div class=links>
+<a href="https://github.com/Ajayvi20/Homely-Hub-">GitHub</a></div>
+</article>
+<article id="pcb">
+<div class="art art2" role=img aria-label="Close view of printed circuit board"></div><small>Python · PyTorch · OpenCV</small>
+<h3>PCB defect detection</h3>
+<p>A visual inspection tool that marks six kinds of defects directly on a circuit board image.</p>
+<details>
+<summary>How it works</summary>
+<p>I prepared the images with OpenCV, trained a YOLO detector and evaluated it using precision, recall and mean average precision. I built a Streamlit interface so someone can upload a board image and see where to inspect it.</p></details>
+</article>
+</div>
+</section>
+</main>
+<footer><b>Ajay Vibuthi</b><nav>
+<a href="https://github.com/Ajayvi20">GitHub</a>
+<a href="https://linkedin.com/in/vibuthi-ajay-713147293">LinkedIn</a>
+<a href="#top">Top</a></nav></footer>
+</body>
+</html>
